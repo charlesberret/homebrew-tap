@@ -3,8 +3,8 @@ class Cowbell < Formula
 
   desc "Pick an agent for this directory: running, resume, or new"
   homepage "https://pypi.org/project/cowbell/"
-  url "https://files.pythonhosted.org/packages/e8/73/a31062655d6102076e80f2b7181d85304209da665eed023ad87470b7402f/cowbell-0.3.0.tar.gz"
-  sha256 "aba7a2535f7b8e05c809b73cfe5c118be775acdb1f7fb47c9d24f8a0187e374b"
+  url "https://files.pythonhosted.org/packages/44/d0/f068f5f67b9c1f1bc37ccc41c3980485cf54de1b09c23c383e70935bb4d0/cowbell-0.3.1.tar.gz"
+  sha256 "598b046020eff3084eee91dea5038276f923fdd6d586e45caa0dafce4a5ee55a"
   license "MIT"
 
   depends_on "python@3.13"
