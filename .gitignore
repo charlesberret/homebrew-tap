@@ -1,0 +1,10 @@
+# Local working files - never publish
+.local/
+.inbox/
+.claude/
+.cursor/
+.grok/
+.aider*
+.env
+.DS_Store
+.worktrees/
